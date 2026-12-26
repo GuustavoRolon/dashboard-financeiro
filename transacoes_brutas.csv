@@ -1,0 +1,231 @@
+data;descricao;valor;categoria
+01/01/2026;Combustível;24,68;Transporte
+2026-01-03;Compra no mercado;162,67;Mercado
+05/01/2026;Salário;3600,00; Salário 
+06/01/2026;Jogo;70,83;Lazer
+07/01/2026;Transporte público;49,69;Transporte
+2026-01-07;Jantar;42,67;Restaurantes
+2026-01-08;Curso online;189,90; Educação 
+2026-01-08;Compra no mercado;111,25;mercado
+2026-01-09;Farmácia;198,65; Saúde 
+2026-01-10;Aluguel;950,00;aluguel
+2026-01-12;Internet;119,90;Internet
+13/01/2026;Almoço fora;61,92;Restaurantes
+2026-01-15;Streaming;39,90;Assinaturas
+15/01/2026;Música;21,90;Assinaturas
+2026-01-17;Transporte público;13,54;Transporte
+18/01/2026;Aplicativo de transporte;24,79;Transporte
+24/01/2026;Compra no mercado;94,35;Mercado
+24/01/2026;Compra no mercado;204,91;Mercado
+2026-01-25;Aporte mensal;300,00; Investimentos 
+2026-01-26;Cinema;121,06;Lazer
+2026-02-05;Salário;3600,00;Salário
+07/02/2026;Parque;114,22;Lazer
+08/02/2026;Curso online;189,90;Educação
+08/02/2026;Aplicativo de transporte;69,14;Transporte
+10/02/2026;Aluguel;950,00;Aluguel
+12/02/2026;Internet;119,90;Internet
+13/02/2026;Aplicativo de transporte;38,30;Transporte
+15/02/2026;Streaming;39,90;Assinaturas
+15/02/2026;Música;21,90;assinaturas
+2026-02-15;Jantar;55,25;Restaurantes
+2026-02-18;  Compra no mercado  ;121,04;Mercado
+2026-02-18;Lanchonete;53,36;Restaurantes
+21/02/2026;Compra no mercado;166,59;Mercado
+2026-02-22;Cinema;103,10;Lazer
+2026-02-23;Combustível;14,66;Transporte
+25/02/2026;Aporte mensal;600,00;Investimentos
+2026-02-27;Aplicativo de transporte;21,43;Transporte
+2026-02-28;Compra no mercado;130,63;Mercado
+2026-02-28;Combustível;62,26;Transporte
+2026-03-02;  Compra no mercado  ;112,07;Mercado
+2026-03-02;Compra no mercado;192,71; Mercado 
+05/03/2026;Salário;3600,00; Salário 
+2026-03-05;Combustível;55,21;Transporte
+05/03/2026;Jogo;40,91;Lazer
+2026-03-06;  Lanchonete  ;66,66;Restaurantes
+08/03/2026;  Curso online  ;189,90;Educação
+10/03/2026;  Aluguel  ;950,00;ALUGUEL
+2026-03-12;Internet;119,90;INTERNET
+13/03/2026;Compra no mercado;117,48;Mercado
+13/03/2026;Consulta;160,53;Saúde
+2026-03-15;Streaming;39,90;Assinaturas
+2026-03-15;Música;21,90; Assinaturas 
+2026-03-18;Aplicativo de transporte;;Transporte
+2026-03-19;Transporte público;30,25;Transporte
+19/03/2026;Jogo;73,44;Lazer
+21/03/2026;Aplicativo de transporte;34,95; Transporte 
+2026-03-21;Aplicativo de transporte;20,29;Transporte
+2026-03-25;  Aporte mensal  ;400,00;Investimentos
+2026-03-27;  Compra no mercado  ;187,56;Mercado
+28/03/2026;Almoço fora;46,46;Restaurantes
+04/04/2026;Transporte público;29,31;Transporte
+05/04/2026;Salário;3600,00;SALÁRIO
+2026-04-05;Aplicativo de transporte;56,23;Transporte
+2026-04-08;Curso online;189,90;Educação
+2026-04-08;Lanchonete;106,02; Restaurantes 
+10/04/2026;Aluguel;950,00; Aluguel 
+12/04/2026;Internet;119,90;Internet
+2026-04-12;Jantar;52,96;Restaurantes
+14/04/2026;Combustível;38,32;Transporte
+15/04/2026;Streaming;39,90;Assinaturas
+2026-04-15;Música;21,90;Assinaturas
+16/04/2026;Farmácia;245,82;Saúde
+2026-04-17;Combustível;41,45;Transporte
+2026-04-20;Parque;88,63;lazer
+21/04/2026;Compra no mercado;127,62;MERCADO
+2026-04-21;Transporte público;47,32;Transporte
+22/04/2026;Compra no mercado;203,87;Mercado
+24/04/2026;Transporte público;27,28; Transporte 
+25/04/2026;Aporte mensal;300,00; Investimentos 
+2026-04-25;Compra no mercado;117,36;Mercado
+01/05/2026;Transporte público;44,13; Transporte 
+2026-05-03;Lanchonete;52,85;Restaurantes
+2026-05-05;Salário;3600,00; Salário 
+05/05/2026;Lanchonete;105,16;Restaurantes
+07/05/2026;  Transporte público  ;55,81;transporte
+08/05/2026;Curso online;189,90;Educação
+2026-05-08;Combustível;15,71;transporte
+08/05/2026;Cinema;138,65; Lazer 
+2026-05-10;Aluguel;950,00;Aluguel
+12/05/2026;  Internet  ;119,90;Internet
+2026-05-13;Transporte público;49,69;TRANSPORTE
+2026-05-15;Streaming;39,90;assinaturas
+15/05/2026;Música;21,90;Assinaturas
+2026-05-15;Transporte público;38,19;Transporte
+17/05/2026;Compra no mercado;202,14; Mercado 
+2026-05-18;Compra no mercado;103,12;Mercado
+19/05/2026;Combustível;12,42;transporte
+2026-05-22;Compra no mercado;146,54; Mercado 
+22/05/2026;Jantar;51,07;Restaurantes
+23/05/2026;Combustível;53,35;Transporte
+25/05/2026;  Aporte mensal  ;400,00; Investimentos 
+02/06/2026;Aplicativo de transporte;54,24;transporte
+04/06/2026;Almoço fora;83,91;Restaurantes
+2026-06-05;Salário;3600,00;SALÁRIO
+07/06/2026;Compra no mercado;93,21;mercado
+07/06/2026;Transporte público;38,02;transporte
+2026-06-08;Curso online;189,90;Educação
+2026-06-10;Aluguel;950,00;Aluguel
+12/06/2026;Internet;119,90; Internet 
+2026-06-14;Compra no mercado;137,55;Mercado
+2026-06-14;Combustível;28,16;Transporte
+15/06/2026;Streaming;39,90;Assinaturas
+2026-06-15;Música;21,90;assinaturas
+2026-06-16;Jantar;51,03;Restaurantes
+2026-06-18;Almoço fora;107,67;Restaurantes
+22/06/2026;Compra no mercado;140,35;Mercado
+25/06/2026;Aporte mensal;600,00;Investimentos
+25/06/2026;Almoço fora;47,47; Restaurantes 
+26/06/2026;Combustível;26,42;Transporte
+28/06/2026;Compra no mercado;182,07;Mercado
+2026-06-28;  Cinema  ;83,18;lazer
+02/07/2026;Transporte público;54,67;Transporte
+2026-07-02;Transporte público;30,19;transporte
+2026-07-02;Transporte público;39,65;transporte
+2026-07-03;Transporte público;15,94;Transporte
+05/07/2026;  Salário  ;3800,00; Salário 
+05/07/2026;Combustível;29,21;Transporte
+08/07/2026;  Curso online  ;189,90;Educação
+2026-07-08;Lanchonete;79,59; Restaurantes 
+09/07/2026;Almoço fora;85,23;RESTAURANTES
+2026-07-09;Consulta;84,87;Saúde
+2026-07-10;Aluguel;950,00;Aluguel
+10/07/2026;Compra no mercado;139,22;Mercado
+12/07/2026;Internet;119,90;Internet
+13/07/2026;Cinema;142,99;Lazer
+2026-07-15;Streaming;39,90;assinaturas
+2026-07-15;Música;21,90; Assinaturas 
+2026-07-17;Combustível;61,38;transporte
+2026-07-18;Compra no mercado;172,66;Mercado
+2026-07-19;Lanchonete;74,21;Restaurantes
+20/07/2026;Trabalho extra;527,38;Extras
+20/07/2026;Almoço fora;66,44;Restaurantes
+2026-07-24;Compra no mercado;219,36;Mercado
+2026-07-25;Aporte mensal;600,00; Investimentos 
+26/07/2026;Compra no mercado;189,92;Mercado
+2026-07-28;Transporte público;21,13;Transporte
+01/08/2026;Compra no mercado;144,16;mercado
+2026-08-03;Compra no mercado;155,27;mercado
+2026-08-05;  Salário  ;3800,00;Salário
+05/08/2026;Aplicativo de transporte;63,09;Transporte
+2026-08-07;  Lanchonete  ;82,57;Restaurantes
+08/08/2026;Curso online;189,90;Educação
+08/08/2026;Aplicativo de transporte;28,53;Transporte
+2026-08-09;Cinema;136,77;Lazer
+2026-08-09;Lanchonete;71,64;Restaurantes
+2026-08-10;Aluguel;950,00;Aluguel
+12/08/2026;Internet;119,90;internet
+2026-08-15;Streaming;39,90;Assinaturas
+15/08/2026;Música;21,90; Assinaturas 
+15/08/2026;Transporte público;52,81;transporte
+18/08/2026;Almoço fora;55,43;RESTAURANTES
+19/08/2026;Compra no mercado;219,45;MERCADO
+20/08/2026;Transporte público;42,68;Transporte
+2026-08-20;Almoço fora;88,82;Restaurantes
+22/08/2026;Transporte público;29,36;Transporte
+2026-08-22;Combustível;66,46;Transporte
+25/08/2026;Aporte mensal;600,00;investimentos
+2026-08-25;Compra no mercado;211,00; Mercado 
+2026-09-01;Compra no mercado;126,70;Mercado
+01/09/2026;Combustível;16,36;Transporte
+05/09/2026;Salário;3800,00;Salário
+05/09/2026;Compra no mercado;169,20;mercado
+2026-09-05;Aplicativo de transporte;19,39;transporte
+2026-09-08;Curso online;189,90;Educação
+2026-09-08;Almoço fora;108,22;Restaurantes
+2026-09-09;Compra no mercado;102,62;MERCADO
+2026-09-10;Aluguel;950,00;ALUGUEL
+10/09/2026;Aplicativo de transporte;64,14;Transporte
+2026-09-12;Internet;119,90;internet
+2026-09-14;  Lanchonete  ;91,21;Restaurantes
+15/09/2026;Streaming;39,90;assinaturas
+2026-09-15;Música;21,90;Assinaturas
+18/09/2026;Transporte público;36,81;Transporte
+22/09/2026;Show;110,03; Lazer 
+23/09/2026;Combustível;43,64;Transporte
+2026-09-25;Aporte mensal;300,00;Investimentos
+2026-09-25;Lanchonete;101,31;restaurantes
+2026-09-26;Combustível;64,14;Transporte
+2026-09-27;Compra no mercado;118,74;Mercado
+2026-09-27;  Aplicativo de transporte  ;45,79;Transporte
+04/10/2026;Aplicativo de transporte;62,59;Transporte
+2026-10-05;Salário;3800,00;Salário
+2026-10-08;Curso online;189,90;Educação
+09/10/2026;Combustível;57,67;Transporte
+10/10/2026;Aluguel;950,00;Aluguel
+2026-10-12;Internet;119,90;Internet
+2026-10-13;Parque;63,43;lazer
+15/10/2026;Streaming;39,90;assinaturas
+15/10/2026;Música;21,90;Assinaturas
+17/10/2026;Jantar;85,96;Restaurantes
+2026-10-24;Compra no mercado;209,43;Mercado
+2026-10-25;Aporte mensal;300,00;Investimentos
+2026-10-25;Jantar;61,34; Restaurantes 
+2026-10-26;Compra no mercado;210,31;Mercado
+26/10/2026;Compra no mercado;173,79;Mercado
+27/10/2026;Aplicativo de transporte;32,28;Transporte
+27/10/2026;Combustível;24,93;Transporte
+2026-10-28;Aplicativo de transporte;24,90;transporte
+04/11/2026;Aplicativo de transporte;64,17;Transporte
+05/11/2026;Salário;3800,00;Salário
+2026-11-07;Aplicativo de transporte;14,57;Transporte
+2026-11-08;Curso online;189,90;Educação
+09/11/2026;Compra no mercado;105,00;Mercado
+2026-11-09;Compra no mercado;85,36;Mercado
+2026-11-10;Aluguel;950,00;Aluguel
+11/11/2026;Parque;;lazer
+12/11/2026;Internet;119,90;Internet
+14/11/2026;Transporte público;69,09;transporte
+14/11/2026;Combustível;42,16;transporte
+14/11/2026;Cinema;143,86;Lazer
+15/11/2026;Streaming;39,90;Assinaturas
+2026-11-15;Música;21,90;Assinaturas
+20/11/2026;Compra no mercado;140,84;mercado
+2026-11-22;Jantar;59,46;Restaurantes
+24/11/2026;Transporte público;50,90;Transporte
+2026-11-24;Jantar;73,03;restaurantes
+25/11/2026;Aporte mensal;300,00;Investimentos
+2026-11-26;Transporte público;51,84;Transporte
+2026-04-21;Transporte público;47,32;Transporte
+25/06/2026;Aporte mensal;600,00;Investimentos
