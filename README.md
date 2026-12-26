@@ -1,5 +1,7 @@
 # Dashboard Financeiro
 
+**Acesse o dashboard:** https://dashboard-financeiro-mxu29hixxjf7ugebwfyour.streamlit.app
+
 Projeto de portfólio que simula o controle financeiro de uma pessoa ao longo de 11 meses (jan a nov de 2026): um extrato "sujo" entra em CSV, é limpo com Python e Pandas, vai para um banco SQLite e é analisado com SQL e um dashboard em Streamlit.
 
 > Todos os dados são **fictícios**, gerados por script, só para estudo.
