@@ -82,3 +82,4 @@ python limpar_dados.py
 | `limpar_dados.py` | Limpa o CSV e grava as transações |
 | `consultas.sql` | Consultas das quatro perguntas |
 | `dashboard.py` | Dashboard em Streamlit |
+| `consultar.py` | Roda a consulta de despesas fixas direto no banco |

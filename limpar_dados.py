@@ -17,7 +17,7 @@ df = df.drop_duplicates()
 sem_valor = df[df["valor"].isna()]
 
 if not sem_valor.empty:
-    sem_valor.to_csv(pasta / "linas_rejeitadas.csv", sep=";", index=False)
+    sem_valor.to_csv(pasta / "linhas_rejeitadas.csv", sep=";", index=False)
     print(f"{len(sem_valor)} linha(s) sem valor foram rejeitadas.")
 
 df = df.dropna(subset=["valor"])
