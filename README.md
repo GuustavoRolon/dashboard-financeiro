@@ -4,7 +4,7 @@ Projeto de portfólio que simula o controle financeiro de uma pessoa ao longo de
 
 > Todos os dados são **fictícios**, gerados por script, só para estudo.
 
-![Dashboard](imagens/dashboard.png)
+![Dashboard](prints.png)
 
 ## O que o projeto responde
 
