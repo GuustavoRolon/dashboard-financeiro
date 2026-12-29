@@ -176,6 +176,7 @@ with aba1:
         st.dataframe(saldo)
 
 with aba2:
+    with aba2:
     st.subheader("Gastos por categoria")
     grafico_gastos = px.bar(
         gastos, x="total", y="nome", orientation="h",
@@ -184,6 +185,38 @@ with aba2:
     )
     grafico_gastos.update_layout(showlegend=False, yaxis={"categoryorder": "total ascending"})
     st.plotly_chart(grafico_gastos)
+
+    st.subheader("Para onde vai a receita")
+    destino = carregar("""
+    SELECT
+        CASE
+            WHEN c.nome = 'Investimentos' THEN 'Investimentos'
+            WHEN c.natureza = 'fixa' THEN 'Despesas fixas'
+            ELSE 'Despesas variáveis'
+        END AS grupo,
+        SUM(t.valor) / 100.0 AS total
+    FROM transacoes t
+    JOIN categorias c ON c.id = t.categoria_id
+    WHERE c.tipo = 'despesa'
+    GROUP BY grupo
+    """)
+    sobra = pd.DataFrame(
+        [{"grupo": "Sobra", "total": saldo["receitas"].sum() - saldo["despesas"].sum()}]
+    )
+    destino = pd.concat([destino, sobra], ignore_index=True)
+
+    grafico_destino = px.pie(
+        destino, names="grupo", values="total", hole=0.5, color="grupo",
+        color_discrete_map={
+            "Despesas fixas": "#2563EB",
+            "Despesas variáveis": "#F59E0B",
+            "Investimentos": "#0891B2",
+            "Sobra": "#16A34A",
+        },
+    )
+    grafico_destino.update_traces(textinfo="percent+label")
+    grafico_destino.update_layout(showlegend=False)
+    st.plotly_chart(grafico_destino)
 
 with aba3:
     st.subheader("Variação dos gastos entre dois meses")
