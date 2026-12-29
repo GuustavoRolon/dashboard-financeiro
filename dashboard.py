@@ -35,6 +35,46 @@ def carregar(consulta, params=None):
     conexao.close()
     return tabela
 
+def rosca(periodo, receita_total, despesa_total, altura=300):
+    destino = carregar("""
+    SELECT
+        CASE
+            WHEN c.nome = 'Investimentos' THEN 'Investimentos'
+            WHEN c.natureza = 'fixa' THEN 'Despesas fixas'
+            ELSE 'Despesas variáveis'
+        END AS grupo,
+        SUM(t.valor) / 100.0 AS total
+    FROM transacoes t
+    JOIN categorias c ON c.id = t.categoria_id
+    WHERE c.tipo = 'despesa'
+      AND (:periodo = 'Todos' OR strftime('%Y-%m', t.data) = :periodo)
+    GROUP BY grupo
+    """, params={"periodo": periodo})
+    sobra = pd.DataFrame(
+        [{"grupo": "Sobra", "total": max(receita_total - despesa_total, 0)}]
+    )
+    destino = pd.concat([destino, sobra], ignore_index=True)
+
+    figura = px.pie(
+        destino, names="grupo", values="total", hole=0.6, color="grupo",
+        color_discrete_map={
+            "Despesas fixas": "#2563EB",
+            "Despesas variáveis": "#F59E0B",
+            "Investimentos": "#0891B2",
+            "Sobra": "#16A34A",
+        },
+    )
+    figura.update_traces(textinfo="percent", textfont_size=14, insidetextorientation="horizontal")
+    figura.update_layout(
+        height=altura, margin=dict(t=10, b=10, l=10, r=10),
+        legend=dict(orientation="h", yanchor="top", y=-0.02, xanchor="center", x=0.5),
+        annotations=[dict(
+            text=f"<b>{brl(receita_total)}</b><br>receita",
+            x=0.5, y=0.5, showarrow=False, font_size=14,
+        )],
+    )
+    return figura
+
 
 saldo = carregar("""
 SELECT
@@ -105,8 +145,7 @@ with aba0:
     m2.metric("Despesas", brl(despesas), delta=delta_desp, delta_color="inverse")
     m3.metric("Saldo", brl(resultado), delta=delta_saldo)
     m4.metric("Despesas fixas", f"{pct_fixas:.1f}%".replace(".", ",") + " da receita")
-
-    g1, g2 = st.columns(2)
+    g1, g2, g3 = st.columns([2, 1.6, 1.4])
 
     with g1:
         st.markdown("**Receitas e despesas por mês**")
@@ -140,6 +179,10 @@ with aba0:
             yaxis={"categoryorder": "total ascending"},
         )
         st.plotly_chart(fig_cat)
+
+        with g3:
+         st.markdown("**Para onde vai a receita**")
+         st.plotly_chart(rosca(periodo, receitas, despesas))
 
     st.info(
     "**O que os dados mostram**\n\n"
@@ -176,47 +219,24 @@ with aba1:
         st.dataframe(saldo)
 
 with aba2:
-    with aba2:
-    st.subheader("Gastos por categoria")
-    grafico_gastos = px.bar(
-        gastos, x="total", y="nome", orientation="h",
-        color="nome", color_discrete_map=CORES_CATEGORIAS,
-        labels={"total": "R$", "nome": ""},
-    )
-    grafico_gastos.update_layout(showlegend=False, yaxis={"categoryorder": "total ascending"})
-    st.plotly_chart(grafico_gastos)
+    esq, dir = st.columns(2)
 
-    st.subheader("Para onde vai a receita")
-    destino = carregar("""
-    SELECT
-        CASE
-            WHEN c.nome = 'Investimentos' THEN 'Investimentos'
-            WHEN c.natureza = 'fixa' THEN 'Despesas fixas'
-            ELSE 'Despesas variáveis'
-        END AS grupo,
-        SUM(t.valor) / 100.0 AS total
-    FROM transacoes t
-    JOIN categorias c ON c.id = t.categoria_id
-    WHERE c.tipo = 'despesa'
-    GROUP BY grupo
-    """)
-    sobra = pd.DataFrame(
-        [{"grupo": "Sobra", "total": saldo["receitas"].sum() - saldo["despesas"].sum()}]
-    )
-    destino = pd.concat([destino, sobra], ignore_index=True)
+    with esq:
+        st.subheader("Gastos por categoria")
+        grafico_gastos = px.bar(
+            gastos, x="total", y="nome", orientation="h",
+            color="nome", color_discrete_map=CORES_CATEGORIAS,
+            labels={"total": "R$", "nome": ""},
+        )
+        grafico_gastos.update_layout(
+            showlegend=False, height=450,
+            yaxis={"categoryorder": "total ascending"},
+        )
+        st.plotly_chart(grafico_gastos)
 
-    grafico_destino = px.pie(
-        destino, names="grupo", values="total", hole=0.5, color="grupo",
-        color_discrete_map={
-            "Despesas fixas": "#2563EB",
-            "Despesas variáveis": "#F59E0B",
-            "Investimentos": "#0891B2",
-            "Sobra": "#16A34A",
-        },
-    )
-    grafico_destino.update_traces(textinfo="percent+label")
-    grafico_destino.update_layout(showlegend=False)
-    st.plotly_chart(grafico_destino)
+    with dir:
+        st.subheader("Para onde vai a receita")
+        st.plotly_chart(rosca("Todos", saldo["receitas"].sum(), saldo["despesas"].sum(), altura=450))
 
 with aba3:
     st.subheader("Variação dos gastos entre dois meses")
